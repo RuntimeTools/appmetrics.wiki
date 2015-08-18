@@ -19,3 +19,6 @@ The remaining perspectives do apply, except for the following sub-sections:
 
 ## Timeline in the Method profiling view
 When you monitor Node.js applications, the timeline shows invocation times to the nearest capture interval. The Node Application Metrics agent attempts to capture and send a batch of sample data every 5 seconds, but might be delayed by application tasks that are running on the Node.js event loop.
+
+----
+Applies to: `appmetrics-1.0.0`
