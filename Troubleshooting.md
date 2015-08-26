@@ -1,5 +1,15 @@
 Find below some possible problem scenarios and corresponding diagnostic steps.
 
+### Error "The specified module could not be found ... appmetrics.node"
+This error indicates there was a problem while loading the native part of the module or one of its dependent libraries. On Windows, `appmetrics.node` depends on a particular version of the C runtime library and if it cannot be found this error is the likely result.
+
+Check:
+
+* Does the `appmetrics.node` file exist in the indicated location? If not, try reinstalling the module.
+* For version `1.0.0` on Windows: are `msvcr100.dll` and `msvcp100.dll` installed on your Windows system, and do they match the bitness (32-bit or 64-bit) of your Node.js runtime environment? If not, you may be able to install them with the *Visual C++ Redistributable Packages for Visual Studio 2010* package from the Microsoft website.
+
+Note: On Windows, the global module installation directory might be shared between multiple Node.js runtime environments. This can cause problems with globally installed modules with native components, particularly if some of the Node.js runtime environments are 32-bit and others are 64-bit because the native components will only work with those with matching bitness.
+
 ### Checking Node Application Metrics has started
 By default, a message similar to the following will be written to console output:
 
