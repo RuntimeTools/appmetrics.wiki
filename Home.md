@@ -3,3 +3,4 @@
 * [[Contributing]]
 * [[Using Node Application Metrics with the Health Center client]]
 * [[Troubleshooting]]
+* [[Limitations and known problems]]
