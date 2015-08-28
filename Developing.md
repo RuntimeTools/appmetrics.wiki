@@ -1,6 +1,9 @@
+You will need a **git** client and a **compiler** to clone and build.
+
+On Windows, you will need to use the MS Visual Studio 2013 compiler (to build against `msvcr120.dll` / `msvcp120.dll`) for compatibility with the Health Center agent core binaries. If you do not, then the Node.js process will probably crash when appmetrics starts.
+
 ## Get the source code
 
-## 
 *Clone from github*
 
     git clone https://github.com/RuntimeTools/appmetrics
