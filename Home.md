@@ -1,2 +1,5 @@
+* [[Installing from source]]
+* [[Developing]]
+* [[Contributing]]
 * [[Using Node Application Metrics with the Health Center client]]
 * [[Troubleshooting]]
