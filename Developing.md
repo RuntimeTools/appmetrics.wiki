@@ -23,3 +23,10 @@ To build and install (and run install scripts), go up a level and install the pr
     cd ..
     npm install ./appmetrics
 
+## Repository layout
+
+The main development branch is `master`. Each release is tagged `appmetrics-X.0.Z` and the `latest-release` branch contains the latest tagged release.
+
+## Versioning scheme
+
+The npm package for this project uses a semver-parsable X.0.Z version number for releases, where X is incremented for breaking changes to the public API described in this document and Z is incremented for bug fixes and for non-breaking changes to the public API that provide new function.
