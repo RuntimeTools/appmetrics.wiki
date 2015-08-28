@@ -1,4 +1,5 @@
-Find below some possible problem scenarios and corresponding diagnostic steps.
+Find below some possible problem scenarios and corresponding diagnostic steps. 
+NOTE: Links to README.md in this page go to README.md in `appmetrics-1.0.1` (not the `master` or `latest-release` version of the file).
 
 ### Checking Node Application Metrics has started
 By default, a message similar to the following will be written to console output when Node Application Metrics starts:
