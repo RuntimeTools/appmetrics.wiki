@@ -1,6 +1,6 @@
 * [[Installing from source]]
 * [[Developing]]
-* [[Contributing]]
+* [Contributing](https://github.com/RuntimeTools/appmetrics/blob/master/CONTRIBUTING.md)
 * [[Using Node Application Metrics with the Health Center client]]
 * [[Troubleshooting]]
 * [[Limitations and known problems]]
