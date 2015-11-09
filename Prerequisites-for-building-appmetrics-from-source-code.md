@@ -1,3 +1,24 @@
-On Windows, you will need to use the MS Visual Studio 2012/2013 compiler (to build against msvcr120.dll / msvcp120.dll) for compatibility with the Health Center agent core binaries. If you do not, then the Node.js process will probably crash when appmetrics starts.
+You will need the following installed and on your `PATH`:
 
-On *NIX, you will need gcc toolchain version 4.8 to build for Node.js v4. If you do not have this, the compilation will fail with errors.
+* Python 2.7
+* One of:
+  * Node.js v0.10
+  * Node.js v0.12
+  * iojs v2
+  * Node.js v4
+
+You will also need a **compiler**:
+
+* **On Windows**, Microsoft Visual Studio
+* **On *NIX**, gcc toolchain
+
+#### Minimum compiler versions for appmetrics 1.0.3
+
+Node.js version | AIX     | Linux Intel | Max OS X | Linux ppc be* | Linux ppc le*  | Linux Z/390 | Windows
+----------------|---------|-------------|----------|---------------|----------------|-------------|--------
+v0.10           | gcc 4.6 | gcc 4.4     | gcc 4.2  | gcc 4.4       | gcc 4.8        | gcc 4.4     | MSVS 2012
+v0.12           | gcc 4.6 | gcc 4.4     | gcc 4.2  | gcc 4.4       | gcc 4.8        | gcc 4.4     | MSVS 2012
+v2              | gcc 4.8 | gcc 4.4     | gcc 4.2  | -             | -              | -           | MSVS 2012
+v4              | gcc 4.8 | gcc 4.8     | gcc 4.8  | gcc 4.8       | gcc 4.8        | gcc 4.8     | MSVS 2012
+
+* be = bid endian, le = little endian
