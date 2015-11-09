@@ -21,4 +21,4 @@ v0.12           | gcc 4.6 | gcc 4.4     | gcc 4.2  | gcc 4.4       | gcc 4.8    
 v2              | gcc 4.8 | gcc 4.4     | gcc 4.2  | -             | -              | -           | MSVS 2012
 v4              | gcc 4.8 | gcc 4.8     | gcc 4.8  | gcc 4.8       | gcc 4.8        | gcc 4.8     | MSVS 2012
 
-\* be = bid endian, le = little endian
+\* be = big endian, le = little endian
