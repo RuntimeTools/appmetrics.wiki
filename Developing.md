@@ -13,13 +13,15 @@ You now have latest dev code. To change to the latest release:
 ## Build
 To build inside the source tree (without downloading Health Center core binaries):
 
-    npm install node-gyp nan@1.8.4
+    npm install node-gyp nan@2.x
     node_modules/.bin/node-gyp configure rebuild
 
 To build and install (and run install scripts), go up a level and install the project directory:
 
     cd ..
     npm install ./appmetrics
+
+On Windows, if you have more than one version of Microsoft Visual Studio installed, you may need to configure npm to choose the correct version using `npm config` (for example, `npm config set msvs_version 2012`).
 
 ## Repository layout
 
