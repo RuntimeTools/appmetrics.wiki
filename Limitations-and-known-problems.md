@@ -1,3 +1,7 @@
+`appmetrics-1.0.6`:
+* With early versions of the socket-io npm module, you will get this error https://github.com/RuntimeTools/appmetrics/issues/135  You need to be on a minimum level of socket-io of 1.0.1
+
+
 `appmetrics-1.0.3`:
 * On Node.js v4 the process may occasionally crash on the V8 ProfilerEventsProcessor thread if profiling is enabled. Affected platforms (seen so far): Linux PPC32, Linux PPC64, Linux PPC64LE and Linux x64.
 
