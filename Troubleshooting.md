@@ -16,7 +16,9 @@ Here is a link to the [latest development `README.md`](https://github.com/Runtim
 
 ### Supplementary troubleshooting information:
 
-`1.0.7`: None at this time  
+`1.0.7`:
+* Error "Failed to open library /.../libagentcore.so:/.../libagentcore.so: cannot open shared object file: No such file or directory": see issue https://github.com/RuntimeTools/appmetrics/issues/159
+
 `1.0.6`: None at this time  
 `1.0.5`: None at this time  
 `1.0.4`: None at this time  
