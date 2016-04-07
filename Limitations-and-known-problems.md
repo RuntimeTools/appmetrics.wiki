@@ -2,7 +2,7 @@
 * Installing from github using `npm install` fails to install correctly leading to "Failed to open library /.../libagentcore.so:/.../libagentcore.so: cannot open shared object file: No such file or directory" (see this issue: https://github.com/RuntimeTools/appmetrics/issues/159)
 * Installing from npmjs.com using `npm install` does not work from behind a proxy despite the "Change History" advertising that it does.
 
-`appmetrics-1.0.6`:
+`appmetrics-1.0.6` onwards:
 * With early versions of the socket-io npm module, you will get this error https://github.com/RuntimeTools/appmetrics/issues/135  You need to be on a minimum level of socket-io of 1.0.1
 
 `appmetrics-1.0.3` onwards:
