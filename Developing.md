@@ -1,4 +1,4 @@
-You will need a **git** client and a **compiler** to clone and build. See [[Prerequisites for building appmetrics from source code]].
+You will need a **git** client, **Python 2.7** and a **compiler** to clone and build. See [[Prerequisites for building appmetrics from source code]].
 
 ## Get the source code
 
@@ -12,7 +12,7 @@ You now have latest dev code. To change to the latest release:
 
 ## Build
 To build inside the source tree (without downloading Health Center core binaries):
-
+    cd appmetrics
     npm install node-gyp nan@2.x
     node_modules/.bin/node-gyp configure rebuild
 
