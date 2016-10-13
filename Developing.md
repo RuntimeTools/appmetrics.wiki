@@ -4,7 +4,7 @@ You will need a **git** client, **Python 2.7** and a **compiler** to clone and b
 
 *Clone from github*
 
-    git clone https://github.com/RuntimeTools/appmetrics
+    git clone --recursive https://github.com/RuntimeTools/appmetrics
 
 You now have latest dev code. To change to the latest release:
 
