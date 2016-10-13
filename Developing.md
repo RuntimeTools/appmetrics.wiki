@@ -12,6 +12,7 @@ You now have latest dev code. To change to the latest release:
 
 ## Build
 To build inside the source tree (without downloading Health Center core binaries):
+
     cd appmetrics
     npm install node-gyp nan@2.x
     node_modules/.bin/node-gyp configure rebuild
