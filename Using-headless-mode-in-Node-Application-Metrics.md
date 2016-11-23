@@ -1,24 +1,28 @@
-# What is headless mode?
+## What is headless mode?
 
 Headless mode allows the data collected by the AppMetrics agent to be saved as a `nodeappmetrics${TIMESTAMP}${PID}.hcd` file on the system where the agent is running.
 
-# Why use headless mode?
+## Why use headless mode?
 
 In order to receive the data collected by the AppMetrics agent, a client needs to be connected to consume the data, either using the `monitor()` function to get access to the data via the API, or using the Health Center Eclipse IDE client via a MQTT connection. By storing the agent data collected, it can be processed at a later date without a live connection - ideal for machines that have little to no connectivity to the outside world.
 
-# Configuring headless mode
+## Configuring headless mode
 
 Headless mode is configured using a set of properties, either specified in `appmetrics.properties` or via the `appmetrics.configure()` command.
 
-## Headless properties
+### Headless properties
 | Property                                                   | Value                   | Description  |
 | ---------------------------------------------------------- | ----------------------- | ------------ |
 | com.ibm.diagnostics.healthcenter.headless                  | 'on' or 'off'           | Turns headless data collection on or off. The default is off. |
 | com.ibm.diagnostics.healthcenter.headless.output.directory | Existing directory path | Specifies the directory location in which to store the generated `nodeappmetrics${TIMESTAMP}${PID}.hcd` file(s). The default is the current directory. |
 | com.ibm.diagnostics.healthcenter.headless.files.to.keep    | Positive integer        | Specifies the number of *.hcd files to generate before deleting the oldest one to make disk space for the next one. The default is 10. |
 | com.ibm.diagnostics.healthcenter.headless.run.duration     | Positive integer        | Specifies the number of minutes to collect data into the `nodeappmetrics${TIMESTAMP}${PID}.hcd` file(s), after which data collection will continue with the next hcd file, or stop. |
+| com.ibm.java.diagnostics.healthcenter.headless.delay.start | Positive integer        | Sets a delayed start time, in minutes. The agent waits for this length of time before starting to collect data. The default time is 0, which specifies no delay. |
+| com.ibm.java.diagnostics.healthcenter.headless.files.max.size | Positive integer between 5000000 and 2000000000 | Sets the maximum size, in bytes, of each output file that is created by headless mode. The size must be between 5000000 (5 MB) and 2000000000 (2GB). If you set a value lower than 5 MB, the property defaults to 5 MB. If you set a value greater than 2 GB, the property is ignored. By default, this property is not set, and the maximum file size is 2GB. |
+| com.ibm.java.diagnostics.healthcenter.headless.run.pause.duration | Positive integer | Sets the time, in minutes, for the agent to pause between collections. The default value is 0, which specifies no pause. |
+| com.ibm.java.diagnostics.healthcenter.headless.run.number.of.runs | Positive integer | Sets the number of collection runs. The default value is 0, which specifies that this value has no effect and the run lasts until the application ends. |
 
-#Example code
+##Example code
 
 The following code collects agent data for one minute, then outputs the hcd file. You can stop the program by pressing Return.
 ```javascript
