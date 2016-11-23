@@ -16,7 +16,7 @@ Headless mode is configured using a set of properties, either specified in `appm
 | com.ibm.diagnostics.healthcenter.headless                  | 'on' or 'off'           | Turns headless data collection on or off. The default is off. |
 | com.ibm.diagnostics.healthcenter.headless.output.directory | Existing directory path | Specifies the directory location in which to store the generated `nodeappmetrics${TIMESTAMP}${PID}.hcd` file(s). The default is the current directory. |
 | com.ibm.diagnostics.healthcenter.headless.files.to.keep    | Positive integer        | Specifies the number of *.hcd files to generate before deleting the oldest one to make disk space for the next one. The default is 10. |
-| com.ibm.diagnostics.healthcenter.headless.run.duration     | Positive integer        | Specifies the number of minutes to collect data into the `nodeappmetrics${TIMESTAMP}${PID}.hcd` file(s), after which data collection will stop. |
+| com.ibm.diagnostics.healthcenter.headless.run.duration     | Positive integer        | Specifies the number of minutes to collect data into the `nodeappmetrics${TIMESTAMP}${PID}.hcd` file(s), after which data collection will continue with the next hcd file, or stop. |
 
 #Example code
 
