@@ -20,5 +20,25 @@ Headless mode is configured using a set of properties, either specified in `appm
 
 #Example code
 
+The following code collects agent data for one minute, then outputs the hcd file. You can stop the program by pressing Return.
+
+`
+var util = require('util')
+
+var agent = require('appmetrics')
+agent.configure({'com.ibm.diagnostics.healthcenter.headless':'on',
+                 'com.ibm.diagnostics.healthcenter.headless.run.duration':'1',
+                 'com.ibm.diagnostics.healthcenter.headless.run.number.of.runs':'1'});
+agent.start()
+console.log('Press return key to continue')
+
+process.stdin.on('data', function (text) {
+
+        console.log('see you later')
+
+        process.exit()
+
+})
+`
 
 
