@@ -4,7 +4,7 @@ Headless mode allows the data collected by the AppMetrics agent to be saved as a
 
 # Why use headless mode?
 
-In order to receive the data collected by the AppMetrics agent, a client needs to be connected to consume the data, either using the `monitor()` function to get access to the data via the API, or using the Eclipse client via a MQTT connection. By storing the agent data collected, it can be processed at a later date without a live connection - ideal for machines that have little to no connectivity to the outside world.
+In order to receive the data collected by the AppMetrics agent, a client needs to be connected to consume the data, either using the `monitor()` function to get access to the data via the API, or using the Health Center Eclipse IDE client via a MQTT connection. By storing the agent data collected, it can be processed at a later date without a live connection - ideal for machines that have little to no connectivity to the outside world.
 
 # Configuring headless mode
 
@@ -21,8 +21,7 @@ Headless mode is configured using a set of properties, either specified in `appm
 #Example code
 
 The following code collects agent data for one minute, then outputs the hcd file. You can stop the program by pressing Return.
-
-`
+```javascript
 var util = require('util')
 
 var agent = require('appmetrics')
@@ -33,12 +32,10 @@ agent.start()
 console.log('Press return key to continue')
 
 process.stdin.on('data', function (text) {
-
-        console.log('see you later')
-
-        process.exit()
-
+       console.log('see you later')
+       process.exit()
 })
-`
+```
+
 
 
