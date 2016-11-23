@@ -1,0 +1,24 @@
+# What is headless mode?
+
+Headless mode allows the data collected by the AppMetrics agent to be saved as a `nodeappmetrics${TIMESTAMP}${PID}.hcd` file on the system where the agent is running.
+
+# Why use headless mode?
+
+In order to receive the data collected by the AppMetrics agent, a client needs to be connected to consume the data, either using the `monitor()` function to get access to the data via the API, or using the Eclipse client via a MQTT connection. By storing the agent data collected, it can be processed at a later date without a live connection - ideal for machines that have little to no connectivity to the outside world.
+
+# Configuring headless mode
+
+Headless mode is configured using a set of properties, either specified in `appmetrics.properties` or via the `appmetrics.configure()` command.
+
+## Headless properties
+| Property                                                   | Value                   | Description  |
+| ---------------------------------------------------------- | ----------------------- | ------------ |
+| com.ibm.diagnostics.healthcenter.headless                  | 'on' or 'off'           | Turns headless data collection on or off. The default is off. |
+| com.ibm.diagnostics.healthcenter.headless.output.directory | Existing directory path | Specifies the directory location in which to store the generated `nodeappmetrics${TIMESTAMP}${PID}.hcd` file(s). The default is the current directory. |
+| com.ibm.diagnostics.healthcenter.headless.files.to.keep    | Positive integer        | Specifies the number of *.hcd files to generate before deleting the oldest one to make disk space for the next one. The default is 10. |
+| com.ibm.diagnostics.healthcenter.headless.run.duration     | Positive integer        | Specifies the number of minutes to collect data into the `nodeappmetrics${TIMESTAMP}${PID}.hcd` file(s), after which data collection will stop. |
+
+#Example code
+
+
+
