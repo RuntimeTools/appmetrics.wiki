@@ -56,5 +56,27 @@ process.stdin.on('data', function (text) {
 })
 ```
 
+This program is similar, but collects 5 hcd files containing 10 minutes of data each, with a 30 minute gap between collections, starting after a delay of 6 hours, storing the files in the default user's home area in a directory named 'pr54321'.
+
+```javascript
+var util = require('util')
+
+var agent = require('appmetrics')
+agent.configure({'com.ibm.diagnostics.healthcenter.headless':'on',
+                 'com.ibm.diagnostics.healthcenter.headless.run.duration':'10',
+                 'com.ibm.diagnostics.healthcenter.headless.run.pause.duration':'30',
+                 'com.ibm.diagnostics.healthcenter.headless.delay.start':'360',
+                 'com.ibm.diagnostics.healthcenter.headless.output.directory':'\home\default\pr54321',
+                 'com.ibm.diagnostics.healthcenter.headless.run.number.of.runs':'5'});
+agent.start()
+console.log('Press return key to continue')
+
+process.stdin.on('data', function (text) {
+       console.log('see you later')
+       process.exit()
+})
+```
+
+
 
 
