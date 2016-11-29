@@ -56,7 +56,7 @@ process.stdin.on('data', function (text) {
 })
 ```
 
-This program is similar, but collects 5 hcd files containing 10 minutes of data each, with a 30 minute gap between collections, starting after a delay of 6 hours, storing the files in the default user's home area in a directory named 'pr54321'.
+The configuration options available to headless allow for powerful control of when, where and how often you can store data in hcd files, allowing full optimization of data collection. The following code adapts the above example to  collect 5 hcd files containing 10 minutes of data each, with a 30 minute gap between collections, starting after a delay of 6 hours, storing the files in the default user's home area in a directory named 'pr54321'.
 
 ```javascript
 var util = require('util')
