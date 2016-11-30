@@ -66,7 +66,7 @@ agent.configure({'appmetrics.file.collection':'on',
                  'appmetrics.file.run.duration':'10',
                  'appmetrics.file.run.pause.duration':'30',
                  'appmetrics.file.delay.start':'360',
-                 'appmetrics.file.output.directory':'\home\default\pr54321',
+                 'appmetrics.file.output.directory':'/home/default/pr54321',
                  'appmetrics.file.run.number.of.runs':'5'});
 agent.start()
 console.log('Press return key to continue')
