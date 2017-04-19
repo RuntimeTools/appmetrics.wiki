@@ -6,9 +6,9 @@ You will need a **git** client, **Python 2.7** and a **compiler** to clone and b
 
     git clone --recursive https://github.com/RuntimeTools/appmetrics
 
-You now have latest dev code. To change to the latest release:
+You now have latest dev code. To change to the latest release, checkout the tag for the latest release e.g. for 3.0.1:
 
-    git checkout latest-release
+    git checkout tags/3.0.1
 
 ## Build
 To build inside the source tree (without downloading Health Center core binaries):
@@ -26,11 +26,11 @@ On Windows, if you have more than one version of Microsoft Visual Studio install
 
 ## Repository layout
 
-The main development branch is `master`. Each release is tagged `appmetrics-X.0.Z` and the `latest-release` branch contains the latest tagged release.
+The main development branch is `master`. Each release is tagged `X.Y.Z`.
 
 ## Versioning scheme
 
-The npm package for this project uses a semver-parsable X.0.Z version number for releases, where X is incremented for breaking changes to the public API described in this document and Z is incremented for bug fixes and for non-breaking changes to the public API that provide new function.
+The npm package for this project uses a semver-parsable X.Y.Z version number for releases, where X is incremented for breaking changes to the public API, Y is incremented for new function and Z is incremented for bug fixes and for non-breaking changes to the public API.
 
 ### Development versions
-Non-release versions of this project will use semver-parsable X.0.Z-dev.B version numbers, where X.0.Z is the last release with Z incremented and B is an integer.
+Non-release versions of this project will use semver-parsable X.Y.Z-dev.B version numbers, where X.Y.Z is the last release with Z incremented and B is an integer.
