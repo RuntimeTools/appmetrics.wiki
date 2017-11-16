@@ -2,10 +2,10 @@ You will need the following installed and on your `PATH`:
 
 * Python 2.7
 * One of:
-  * Node.js v0.10
-  * Node.js v0.12
-  * iojs v2
   * Node.js v4
+  * Node.js v6
+  * Node.js v7
+  * Node.js v8
 
 You will also need a **compiler**:
 
